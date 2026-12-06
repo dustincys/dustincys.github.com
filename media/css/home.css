@@ -1,11 +1,11 @@
 @font-face {
     font-family: "SentyPea";
-    src: url("https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/fontmin/SentyPea-ysc.woff2") format("woff2");
+    src: url("../../fontmin/SentyPea-ysc.woff2") format("woff2");
     font-display: swap;
 }
 @font-face {
     font-family: "SentySnow";
-    src: url("https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/fontmin/SentySnowMountain-ysc.woff2") format("woff2");
+    src: url("../../fontmin/SentySnowMountain-ysc.woff2") format("woff2");
     font-display: swap;
 }
 .headname {

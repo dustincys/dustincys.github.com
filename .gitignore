@@ -1,5 +1,11 @@
 _site/
-media/
+.bundle/
+.jekyll-cache/
+**/.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+vendor/
+_posts/_figure
+_posts/_cache
 nohup.out
 *~
-
