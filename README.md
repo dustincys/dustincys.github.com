@@ -15,3 +15,5 @@ bundle exec jekyll serve --host 127.0.0.1
 **部署前置条件：先合并中文站的资源迁移并确认其 Pages 构建成功，再删除门户中的旧博客资源。** 未完成中文站迁移时不要合并本仓库的清理变更，否则旧博客仍引用 `/media/css/cnstyle.css`。
 
 `CNAME` 和 Pages 的当前自定义域名绑定保留。首页链接优先指向 `dustincys.github.io/cn/`；GitHub Pages 当前仍可能重定向到自定义域名。以后如切回默认域名，应同步处理 Pages 的 Custom domain、`CNAME` 及旧域名的访问方案；不要修改 `media.yanshuo.site` 图片代理。
+
+`/slide/` 及其两个旧幻灯片入口仅作为兼容跳转；实际仓库是 `slides`，首选地址为 `https://dustincys.github.io/slides/`。跳转脚本保留查询参数和幻灯片页码 hash。
