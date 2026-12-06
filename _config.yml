@@ -1,2 +1,11 @@
 markdown: kramdown
-
+url: https://dustincys.github.io
+baseurl: ""
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - .bundle
+  - .jekyll-cache
+  - .sass-cache
