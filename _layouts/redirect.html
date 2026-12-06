@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>幻灯片地址已更新</title>
+  <link rel="canonical" href="{{ page.redirect_to | escape }}">
+  <meta http-equiv="refresh" content="0;url={{ page.redirect_to | escape }}">
+</head>
+<body>
+  <p><a href="{{ page.redirect_to | escape }}">打开幻灯片</a></p>
+  <script>
+    var target = {{ page.redirect_to | jsonify }};
+    window.location.replace(target + window.location.search + window.location.hash);
+  </script>
+</body>
+</html>
