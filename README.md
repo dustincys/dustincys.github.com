@@ -2,7 +2,7 @@
 
 Jekyll 发布分支为 `master`。首选链接 https://dustincys.github.io/；中文博客由独立的 [cn](https://github.com/dustincys/cn) 仓库发布到 `/cn/`。
 
-门户保留首页、404、`media/css/home.css`、`fontmin/` 字体、favicon、隐私说明、公钥和站长验证文件。博客的 CSS/JS 由 `/cn/media/` 与 `/cn/assets/` 提供；门户的两份字体和 favicon 仍供博客共用。
+门户保留首页、404、`media/css/home.css`、`fontmin/` 字体、favicon、隐私说明、公钥和站长验证文件。博客的 CSS/JS 由 `/cn/assets/` 提供；门户的两份字体和 favicon 仍供博客共用。
 
 使用 Ruby 3.3：
 
